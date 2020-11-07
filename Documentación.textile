@@ -1,0 +1,8 @@
+Proyecto 1 - Monster TECG!
+Instituto Tecnológico de Costa Rica
+Área de Ingeniería en Computadores
+Algoritmos y Estructuras de Datos 1 (CE 1103)
+Segundo Semestre 2020
+
+Se requiere programar un juego de cartas de invocacion de monstruos en modalidad 1 contra 1 con conexion por medio de sockets; cada jugador cuenta con un deck de cartas (se maneja como una pila) que puede invocar para combatir contra el otro jugador. Cada jugador empieza con 4 cartas en la mano (se maneja como una lista doblemente enlazada) en el cual el jugador es capaz de invocar usando maná el monstruo que desee, siempre y cuando posea la cantidad de maná necesaria, 1000 puntos de vida y 200 puntos de maná el cual se regenera en un 25% cada turno. El jugador solo puede jugar cuando es su turno, es decir su interfaz no funciona cuando el jugador no se encuentra en su turno, una vez que sea su turno él toma una carta del deck y el juego se acaba cuando la vida de un jugador llega a 0 o se acaban todas las cartas del deck.
+
