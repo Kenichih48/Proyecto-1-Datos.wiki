@@ -1,0 +1,8 @@
+<p align="center">
+   Proyecto 1 - Monster TECG!<br>
+   Instituto Tecnológico de Costa Rica<br>
+   Área de Ingeniería en Computadores<br>
+   Algoritmos y Estructuras de Datos 1 (CE 1103)<br>
+   Segundo Semestre 2020<br>
+   <img src="https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png"><br>
+</p>
