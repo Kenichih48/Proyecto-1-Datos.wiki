@@ -1,3 +1,3 @@
 Alguno retos encontrados a traves del desarrollo del juego serian: <br>
 * Se malgasto bastante tiempo en la investigacion de funciones basicas de Java puesto a que el conocimiento previo sobre el lenguaje es bastante escaso, se puede gestionar investigando previo a la programacion del proyecto para poder hacer uso efectivo del tiempo otorgado.
-* Errores en la escritura del codigo cuales causaron unas breves pausas en las cuales se tenian que revisar grandes partes de codigo para poder arreglar el problema, se puede arreglar otorgando el cuido necesario a la escritura del codigo para ahorrar problemas inecesarios.
+* Errores en la estructura del codigo cuales causaron unas breves pausas en las cuales se tenian que revisar grandes partes de codigo para poder arreglar el problema, se puede arreglar otorgando el cuido necesario a la escritura del codigo para ahorrar problemas inecesarios.
